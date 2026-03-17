@@ -1,0 +1,38 @@
+body{
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+/*@keyframes myAnimation {
+  from {background-color: brown;}
+  to {background-color: #dbd053;}
+}
+
+.card{
+  width: 300px;
+  height: 200px;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration:5s;
+}*/
+
+.card{
+    width:400px;
+    margin:0px auto;
+    padding: 20px;
+    display: flex; 
+    justify-content: space-around;
+    text-align: center;
+    color: #2b2839;
+    background: #dbd053;
+}
+
+.card:hover{
+    border: 3px solid black;
+    text-shadow: 2px 2px wheat;
+}
+
+.avatar{
+    width: 150px;
+    border:1px solid black;
+}
